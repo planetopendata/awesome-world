@@ -129,6 +129,7 @@ _Where's the open world data?_
 - [The World Factbook @ Central Intelligence Agency (CIA)](https://www.cia.gov/library/publications/the-world-factbook/)
 - [Wikipedia: The World Factbook](http://en.wikipedia.org/wiki/The_World_Factbook) - Commentary
 - [openfactbook :octocat:](https://github.com/openfactbook) - The World Factbook in open data formats. Flags and maps included; managed by Eckhard Licher
+- [Diplomatica Factbook](https://diplomatica.io/) - [:octocat:](https://github.com/Pdxreader/diplomatica) - Open successor to The World Factbook (which stopped updating in February 2026): 261 countries and territories, every figure with source, license and period; free JSON API and open data snapshots (MIT code)
 - [openmundi/factbook.json :octocat:](https://github.com/openmundi/factbook.json) - Datasets (JSON)
 - [openmundi/factbook :octocat:](https://github.com/openmundi/factbook.json) - Profile Pages in HTML; Cleaned-up for (Easier) Processing e.g. Turing into Structured Data (e.g. JSON)
 
